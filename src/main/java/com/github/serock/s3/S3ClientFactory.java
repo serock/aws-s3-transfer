@@ -18,7 +18,7 @@ public class S3ClientFactory {
         final S3AsyncClient s3AsyncClient = S3AsyncClient.crtBuilder()
                 .credentialsProvider(credentialsProvider)
                 .build();
-        final S3AsyncEncryptionClient s3AsyncEncryptionClient = S3AsyncEncryptionClient.builder()
+        final S3AsyncEncryptionClient s3AsyncEncryptionClient = S3AsyncEncryptionClient.builderV4()
                 .aesKey(wrappingKey)
                 .wrappedClient(s3AsyncClient)
                 .build();
