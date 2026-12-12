@@ -5,7 +5,7 @@ Transfer a file to or from AWS S3 using client-side 256-bit AES-GCM encryption.
 * An organization instance of AWS IAM Identity Center
 * A local installation of AWS CLI version 2
 * A local configuration for programmatic access using IAM Identity Center
-* A local installation of Java 21
+* A local installation of Java 25
 
 ## Preparing to use the App
 Set the following environment variables:
@@ -28,11 +28,11 @@ aws sts get-caller-identity
 ## Uploading a File
 
 ```
-java -jar aws-s3-transfer-1.0.0-SNAPSHOT.jar upload <local-file> <bucket> <object-key>
+java -jar aws-s3-transfer-1.0.2.jar upload <local-file> <bucket> <object-key>
 ```
 
 ## Downloading a File
 
 ```
-java -jar aws-s3-transfer-1.0.0-SNAPSHOT.jar download <bucket> <object-key> <local-file>
+java -jar aws-s3-transfer-1.0.2.jar download <bucket> <object-key> <local-file>
 ```
